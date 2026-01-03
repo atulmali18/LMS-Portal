@@ -1,0 +1,438 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Atul Teacher",
+      "email": "teacher@test.com",
+      "password": "123",
+      "role": "teacher"
+    },
+    {
+      "id": "2",
+      "name": "Student User",
+      "email": "student@test.com",
+      "password": "123",
+      "role": "student"
+    },
+    {
+      "id": "3d58",
+      "name": "Amey",
+      "email": "amey@gmail.com",
+      "password": "123",
+      "role": "student",
+      "createdAt": "2025-12-30T11:13:22.718Z"
+    },
+    {
+      "id": "38c2",
+      "name": "Alok",
+      "email": "alok@gmail.com",
+      "password": "123",
+      "role": "student",
+      "createdAt": "2025-12-31T07:50:30.111Z"
+    },
+    {
+      "id": "c68d",
+      "name": "Raghuveer shinde",
+      "email": "r@gmail.com",
+      "password": "123",
+      "role": "student",
+      "createdAt": "2026-01-03T07:25:03.781Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "dd91",
+      "title": "React Mastery",
+      "description": "Master React from basics to advanced concepts",
+      "category": "Web Development",
+      "thumbnail": "data:image/png;base64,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",
+      "duration": "12h",
+      "published": true,
+      "teacherId": "1",
+      "createdAt": "2025-12-30T10:13:23.164Z",
+      "studentsEnrolled": 3,
+      "rating": 4.5
+    },
+    {
+      "id": "3270",
+      "title": "Node.js Complete Guide",
+      "description": "Learn Node.js, Express and backend fundamentals",
+      "category": "Backend",
+      "thumbnail": "data:image/png;base64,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",
+      "duration": "10h",
+      "published": true,
+      "teacherId": "1",
+      "createdAt": "2025-12-30T10:47:08.562Z",
+      "studentsEnrolled": 3,
+      "rating": 4.3
+    },
+    {
+      "id": "43f1",
+      "title": "SQL",
+      "description": "",
+      "category": "Database",
+      "thumbnail": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASQAAACtCAMAAAAu7/J6AAAAzFBMVEWAvQEzMzP///+CwACFxQB5ugAyMTMtJzVrmRovKjQxLzN1uACBvgCEwwBztwAsJDVEVC5ghyKRxUH8/vcqHjbH4KfS5rpljx7q890rIjbO5LKs0nmayVVyphUwLDQpHDZIXC3h7tFunxk2OjN7tQ1YeibX6cGHwCp4rxCp0XHx9+m/3Ju214k5QDLv9uZWdSc8RjFBTi4nFzaizWZSbilcgCRSbyiEvx+LzwBiiyE0NzO925aw1IKUxkucylzj79Q/SzBHWi0mEzdMYys2UsanAAAGh0lEQVR4nO2aa1/iOBSH2zQptqUFuSg3UZSRq1d0cFZG5/L9v9MmhZamJNCdmaWs+3/ejD+nJu2T9CQ5p4YBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEA++H4x71s4eOhVeUihaTvUdWtPhp/3bRw21LbNbvPZt/K+kUNGSDJNxz2led/JAbOUZJqlGwQmLZEks3mEN05HLKkASVogKQOQlAFIygAkZQCSMgBJGYCkDEBSBj6opD97xvqQkizLyJBK9BjL0BS1dkoq+nR3d8wYVbzd/e0Li35pPt4Vd4y51xmTE2OHJoseP5xSa7sk33h6/Gxs7455E0LI9TzdX5Zx+hco0subgm12nVO65b7ZvEcEr8H2pq4Kbun+7GWLJO6x1DW7hS/bugtGVULGvL+Jl7TCRtNpHpb8/vdm+ER26eZMl5dmXp2sGM+0mvx+OWzKrZVdUyOJe/yrIC6yC/ruvEqDkGo76Nzyf0aJ/tqL+uh175Ys664WPRB/uIu+Mi8dtKtkTW+gDBXJpuImU5KKdLj0GI6KpjtmnPBe6uLFChb8p0Ycmti0c73Y91Sy6KnTNRO4tU/WxkvgfW0QmdZmZNhoSiXJKn5eD8myu800ePAqBmIVjBgTU/hk1R+bzt6mk7",
+      "duration": "5h",
+      "published": true,
+      "teacherId": "1",
+      "createdAt": "2025-12-31T07:45:10.501Z",
+      "studentsEnrolled": 1,
+      "rating": 0
+    },
+    {
+      "id": "6c21",
+      "title": "Angular Master",
+      "description": "Frontend course",
+      "category": "Web Development",
+      "thumbnail": "data:image/png;base64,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",
+      "duration": "10h",
+      "published": true,
+      "teacherId": "1",
+      "createdAt": "2026-01-03T07:21:12.469Z",
+      "studentsEnrolled": 0,
+      "rating": 0
+    }
+  ],
+  "modules": [
+    {
+      "id": "r1",
+      "title": "React Fundamentals",
+      "courseId": "dd91",
+      "order": 1
+    },
+    {
+      "id": "r2",
+      "title": "React Hooks",
+      "courseId": "dd91",
+      "order": 2
+    },
+    {
+      "id": "r3",
+      "title": "Advanced React",
+      "courseId": "dd91",
+      "order": 3
+    },
+    {
+      "id": "n1",
+      "title": "Node.js Basics",
+      "courseId": "3270",
+      "order": 1
+    },
+    {
+      "id": "n2",
+      "title": "Core Modules & Event Loop",
+      "courseId": "3270",
+      "order": 2
+    },
+    {
+      "id": "n3",
+      "title": "Express.js",
+      "courseId": "3270",
+      "order": 3
+    },
+    {
+      "id": "33fe",
+      "title": "Introduction to SQL",
+      "courseId": "43f1",
+      "order": 1
+    },
+    {
+      "id": "25c3",
+      "title": "Introdution to angular",
+      "courseId": "6c21",
+      "order": 1
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l1",
+      "title": "What is React?",
+      "duration": "8 min",
+      "type": "video",
+      "contentUrl": "https://www.youtube.com/watch?v=SqcY0GlETPk",
+      "moduleId": "r1",
+      "courseId": "dd91"
+    },
+    {
+      "id": "l2",
+      "title": "JSX Explained",
+      "duration": "12 min",
+      "type": "video",
+      "contentUrl": "https://www.youtube.com/watch?v=7fPXI_MnBOY",
+      "moduleId": "r1",
+      "courseId": "dd91"
+    },
+    {
+      "id": "l3",
+      "title": "useState & useEffect",
+      "duration": "15 min",
+      "type": "video",
+      "contentUrl": "https://www.youtube.com/watch?v=O6P86uwfdR0",
+      "moduleId": "r2",
+      "courseId": "dd91"
+    },
+    {
+      "id": "l4",
+      "title": "Custom Hooks",
+      "duration": "10 min",
+      "type": "article",
+      "contentUrl": "",
+      "moduleId": "r2",
+      "courseId": "dd91"
+    },
+    {
+      "id": "l5",
+      "title": "What is Node.js?",
+      "duration": "6 min",
+      "type": "video",
+      "contentUrl": "https://www.youtube.com/watch?v=BKS4lDIhPaM",
+      "moduleId": "n1",
+      "courseId": "3270"
+    },
+    {
+      "id": "l6",
+      "title": "Event Loop Explained",
+      "duration": "14 min",
+      "type": "video",
+      "contentUrl": "https://www.youtube.com/watch?v=PNa9OMajw9w",
+      "moduleId": "n2",
+      "courseId": "3270"
+    },
+    {
+      "id": "l7",
+      "title": "First Express App",
+      "duration": "20 min",
+      "type": "video",
+      "contentUrl": "https://www.youtube.com/watch?v=L72fhGm1tfE",
+      "moduleId": "n3",
+      "courseId": "3270"
+    },
+    {
+      "id": "bec5",
+      "title": "Hooks",
+      "duration": "15m",
+      "type": "video",
+      "contentUrl": "https://youtu.be/4Ak2jFEIr9o?si=SCDVdWTBFD1xC1Ef",
+      "moduleId": "r3",
+      "courseId": "dd91"
+    },
+    {
+      "id": "3330",
+      "title": "what is internet",
+      "duration": "10m",
+      "type": "video",
+      "contentUrl": "https://www.youtube.com/watch?v=cMi3mNWjtyY",
+      "moduleId": "25c3",
+      "courseId": "6c21"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "q1",
+      "title": "React Basics Quiz",
+      "courseId": "dd91",
+      "duration": 10,
+      "questions": [
+        {
+          "id": 1,
+          "text": "What is JSX?",
+          "options": [
+            "HTML",
+            "Template Engine",
+            "JavaScript XML",
+            "CSS"
+          ],
+          "correctOption": 2
+        },
+        {
+          "id": 2,
+          "text": "Which hook is used for state?",
+          "options": [
+            "useEffect",
+            "useRef",
+            "useState",
+            "useMemo"
+          ],
+          "correctOption": 2
+        }
+      ],
+      "createdAt": "2025-12-30T11:10:00.000Z"
+    },
+    {
+      "id": "q2",
+      "title": "Node.js Basics Quiz",
+      "courseId": "3270",
+      "duration": 10,
+      "questions": [
+        {
+          "id": 1,
+          "text": "What is Node.js?",
+          "options": [
+            "Framework",
+            "Library",
+            "Package",
+            "JavaScript Runtime"
+          ],
+          "correctOption": 3
+        },
+        {
+          "id": 2,
+          "text": "Which engine powers Node.js?",
+          "options": [
+            "SpiderMonkey",
+            "V8",
+            "Chakra",
+            "Java"
+          ],
+          "correctOption": 1
+        }
+      ],
+      "createdAt": "2025-12-30T11:15:00.000Z"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "a1",
+      "quizId": "q1",
+      "studentId": "2",
+      "score": 2,
+      "answers": {
+        "1": 2,
+        "2": 2
+      },
+      "completedAt": "2025-12-30T11:30:00.000Z"
+    },
+    {
+      "id": "a2",
+      "quizId": "q2",
+      "studentId": "2",
+      "score": 1,
+      "answers": {
+        "1": 3,
+        "2": 0
+      },
+      "completedAt": "2025-12-30T11:35:00.000Z"
+    },
+    {
+      "id": "6fe7",
+      "quizId": "q1",
+      "studentId": "2",
+      "score": 100,
+      "answers": {
+        "1": 2,
+        "2": 2
+      },
+      "completedAt": "2025-12-30T11:19:14.261Z"
+    },
+    {
+      "id": "bc00",
+      "quizId": "q2",
+      "studentId": "3d58",
+      "score": 100,
+      "answers": {
+        "1": 3,
+        "2": 1
+      },
+      "completedAt": "2025-12-30T11:25:49.395Z"
+    },
+    {
+      "id": "f73a",
+      "quizId": "q1",
+      "studentId": "3d58",
+      "score": 100,
+      "answers": {
+        "1": 2,
+        "2": 2
+      },
+      "completedAt": "2025-12-31T07:48:50.734Z"
+    },
+    {
+      "id": "0496",
+      "quizId": "q1",
+      "studentId": "c68d",
+      "score": 100,
+      "answers": {
+        "1": 2,
+        "2": 2
+      },
+      "completedAt": "2026-01-03T07:39:33.669Z"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "e1",
+      "courseId": "dd91",
+      "studentId": "2",
+      "enrolledAt": "2025-12-30T10:59:05.942Z",
+      "progress": 60
+    },
+    {
+      "id": "e2",
+      "courseId": "3270",
+      "studentId": "2",
+      "enrolledAt": "2025-12-30T10:49:51.603Z",
+      "progress": 40
+    },
+    {
+      "id": "4717",
+      "courseId": "dd91",
+      "studentId": "3d58",
+      "enrolledAt": "2025-12-30T11:24:18.124Z",
+      "progress": 0
+    },
+    {
+      "id": "c221",
+      "courseId": "3270",
+      "studentId": "3d58",
+      "enrolledAt": "2025-12-31T07:28:13.943Z",
+      "progress": 0
+    },
+    {
+      "id": "299b",
+      "courseId": "43f1",
+      "studentId": "3d58",
+      "enrolledAt": "2025-12-31T07:47:19.110Z",
+      "progress": 0
+    },
+    {
+      "id": "5e2b",
+      "courseId": "dd91",
+      "studentId": "38c2",
+      "enrolledAt": "2025-12-31T07:51:09.299Z",
+      "progress": 0
+    },
+    {
+      "id": "076b",
+      "courseId": "3270",
+      "studentId": "c68d",
+      "enrolledAt": "2026-01-03T07:28:15.021Z",
+      "progress": 0
+    }
+  ],
+  "announcements": [
+    {
+      "id": "an1",
+      "text": "🎉 50% discount on React Mastery – limited time!",
+      "courseId": "dd91",
+      "teacherId": "1",
+      "teacherName": "Atul Teacher",
+      "createdAt": "2025-12-30T10:56:22.698Z"
+    },
+    {
+      "id": "an2",
+      "text": "New Node.js lessons added this week 🚀",
+      "courseId": "3270",
+      "teacherId": "1",
+      "teacherName": "Atul Teacher",
+      "createdAt": "2025-12-30T11:00:00.000Z"
+    },
+    {
+      "id": "948d",
+      "text": "today is holidaya",
+      "courseId": null,
+      "teacherId": "1",
+      "teacherName": "Atul Teacher",
+      "createdAt": "2026-01-03T07:25:35.544Z"
+    }
+  ]
+}
